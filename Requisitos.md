@@ -6,7 +6,7 @@
 * RNF05: O sistema deve possuir layout responsivo.
 * RNF06: O sistema deve utilizar framework de Plataforma mobile Híbrida Cordova.
 * RNF07: O sistema deve ser feito com a IDE Intel® XDK
-* RNF07: As senhas dos usuários devem ser criptografadas.
+* RNF07: As senhas dos usuários devem ser criptografadas com algoritmo padrão SHA-512.
 
 
 
