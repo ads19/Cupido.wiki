@@ -2,4 +2,6 @@
 * RF01: O sistema deve cadastrar os usuários com os seguintes dados: e-mail, senha,nome,Endereço.
 * RF02: O sistema deve permitir que o usuário faça upload de imagens.
 * RF03: O sistema deve permitir que o usuário inclua, edite ou exclua dados de: relacionamento, outros dados pessoais.
-* RF04: O sistema deve permitir o usuário vincular sua conta com alguma rede social
+* RF04: O sistema deve permitir o usuário vincular sua conta com alguma rede social.
+* RNF05: O sistema deve possuir layout responsivo.
+* RNF06: 
