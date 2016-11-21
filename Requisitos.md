@@ -21,9 +21,9 @@
 * RNF06: O Sistema deve cadastrar todas as conversas do chat em um banco de dados.
 * RNF07: O sistema deve utilizar o GPS do celular do usuário para utilizar sua localização
 * RNF08: O banco de dados deve ser o PostgreSQL
-*RNF09: O sistema deve ser feito com linguagem orientada a objetos
-*RNF10: O sistema deve manter todos os usuário cadastrados mesmo ao desativar conta
-*RNF11: O sistema de web-services devem ser feitos em Java
-*RNF12: O sistema de usar arquitetura MVC - (Model, View, Controller)
-*RNF13: O gerenciamento de perfil e deve ser feito pelo celular
-*RNF14: O sistema deve permitir autenticação por rede social 
+* RNF09: O sistema deve ser feito com linguagem orientada a objetos
+* RNF10: O sistema deve manter todos os usuário cadastrados mesmo ao desativar conta
+* RNF11: O sistema de web-services devem ser feitos em Java
+* RNF12: O sistema de usar arquitetura MVC - (Model, View, Controller)
+* RNF13: O gerenciamento de perfil e deve ser feito pelo celular
+* RNF14: O sistema deve permitir autenticação por rede social 
