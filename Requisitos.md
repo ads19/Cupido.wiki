@@ -9,6 +9,7 @@
 * RF06: O sistema deve permitir o cupido selecionar dois perfis de flechado
 * RF07: O sistema deve permitir o usuário selecionar o seu tipo de perfil (cupido, flechado)
 * RF08: O sistema deve permitir o flechado escolher a distância máxima de sua possível combinação
+* RF09: O sistema deve conceder pontos ao cupido toda vez que dois flechados que eles juntou iniciarem uma conversa 
 
 
 
@@ -23,7 +24,7 @@
 * RNF08: O banco de dados deve ser o PostgreSQL
 * RNF09: O sistema deve ser feito com linguagem orientada a objetos
 * RNF10: O sistema deve manter todos os usuário cadastrados mesmo ao desativar conta
-* RNF11: O sistema de web-services devem ser feitos em Java
-* RNF12: O sistema de usar arquitetura MVC - (Model, View, Controller)
-* RNF13: O gerenciamento de perfil e deve ser feito pelo celular
+* RNF11: Os sistemas de web-services devem ser feitos em Java
+* RNF12: O sistema deve usar arquitetura MVC - (Model, View, Controller)
+* RNF13: O gerenciamento de perfil deve ser feito pelo celular
 * RNF14: O sistema deve permitir autenticação por rede social 
