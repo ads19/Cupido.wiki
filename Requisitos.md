@@ -10,7 +10,7 @@
 * RF07: O sistema deve permitir o usuário selecionar o seu tipo de perfil (cupido, flechado)
 * RF08: O sistema deve permitir o flechado escolher a distância máxima de sua possível combinação
 * RF09: O sistema deve conceder pontos ao cupido toda vez que dois flechados que eles juntou iniciarem uma conversa 
-
+* RF10: O sistema deve conter um ranking com os melhores cupidos 
 
 
 **# Requisitos Não Funcionais**
